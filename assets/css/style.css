@@ -1,0 +1,225 @@
+@font-face {
+    font-family: 'PTSANS';
+    src: url('fonts/PT_Sans-Web-Regular.ttf') format('truetype');
+    font-style: normal;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'PTSANS', sans-serif;
+}
+body {
+    width: 1200px;
+    margin: 0 auto;
+}
+header {
+
+}
+.container {
+    height: 56px;
+    width: 1200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+    position: relative;
+}
+.container a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.container a:hover {
+    color: saddlebrown;
+}
+.logo {
+    width: 240px;
+    height: 56px;
+}
+.logo > .logo__0 {
+    position: absolute;
+    left: 40%;
+    top: 0;
+}
+.main1 {
+    width: 100%;
+}
+.photo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+section {
+    padding: 50px 0;
+}
+.one {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.two {
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.container-text-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container-image-1 {
+    background-color: #81B3D2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 400px;
+    height: 260px;
+    color: white;
+}
+.title {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.number {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.text {
+    font-size: 14px;
+}
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 50px;
+    width: 1200px;
+}
+.home1 {
+    margin-bottom: 20px;
+}
+.title2 {
+    font-weight: bold;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+.text3 {
+    font-size: 14px;
+}
+.container-image-2 {
+    display: flex;
+    align-items: center;
+}
+.kanyon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kanyon2 {
+    background-color: #81B3D2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 400px;
+    height: 260px;
+    color: white;
+}
+.title10 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.number20 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.text30 {
+    font-size: 14px;
+}
+.last {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+    background-color: whitesmoke;
+}
+.zag {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.nom {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.pox {
+    font-size: 14px;
+}
+.main-predlast {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 30px;
+}
+.ane {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+.hone {
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+.container-predlast2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #81B3D2;
+    width: 458px;
+    height: 58px;
+    color: white;
+    font-weight: bold;
+    font-size: 21px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a:hover {
+    color: saddlebrown;
+}
+.map {
+    margin-top: 80px;
+    position: relative;
+}
+.tochka {
+    position: absolute;
+    top: 45%;
+    left: 49%;
+}
+.container-last-of-us {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+}
+.blya {
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lasttext {
+    font-size: 21px;
+    font-weight: bold;
+}
+
